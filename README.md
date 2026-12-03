@@ -43,10 +43,9 @@ API cung cấp `GET /api/health` để kiểm tra tình trạng và `GET /api/v1
 
 ## Xuất bản web tĩnh
 
-`npm run build:web` tạo thư mục `dist/`. Khi dùng GitHub Pages ở đường dẫn của repo, đặt tiền tố trước khi build rồi xuất bản **nội dung của `dist/`** qua GitHub Pages.
+`npm run build:web` tạo thư mục `dist/` với đường dẫn gốc `/GYM-FOR-ALL-AGE/` theo mặc định. Xuất bản **nội dung của `dist/`** qua GitHub Pages.
 
 ```powershell
-$env:EXPO_BASE_URL = '/GYM-FOR-ALL-AGE'
 npm run build:web
 ```
 

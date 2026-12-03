@@ -1,4 +1,4 @@
-const baseUrl = process.env.EXPO_BASE_URL;
+const baseUrl = process.env.EXPO_BASE_URL ?? '/GYM-FOR-ALL-AGE';
 
 export default {
   name: 'Tập đúng từ đầu',
