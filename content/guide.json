@@ -1,0 +1,2013 @@
+{
+  "title": "Tập đúng từ đầu, tập bền về sau",
+  "intro": "Kỹ thuật, lịch tập, cách tăng tạ và ăn uống cho người mới, người có kinh nghiệm và trẻ em.",
+  "notice": "Đọc trước khi tập: nội dung ở đây chính xác khoảng 80–90%. Mỗi người có cơ địa, tiền sử chấn thương và mục tiêu khác nhau. Hãy đối chiếu với các nguồn ở mục “Nguồn tham khảo”, và hỏi bác sĩ hoặc huấn luyện viên có chứng chỉ khi bạn đau kéo dài, có bệnh nền hoặc tập cho trẻ nhỏ.",
+  "footer": "Trang này mang tính giáo dục, không thay thế tư vấn y tế hay huấn luyện trực tiếp.",
+  "adults": {
+    "Mới tập": {
+      "goal": "Học đúng kỹ thuật, tạo thói quen, để gân cơ khớp thích nghi. Chưa cần tập nặng hay tập đến kiệt sức.",
+      "sched": [
+        "Tuần 1–4: 3 buổi/tuần toàn thân (Thứ 2 – 4 – 6), mỗi buổi 45–60 phút.",
+        "Mỗi bài 2–3 hiệp × 8–12 lần, nghỉ 60–90 giây, dừng khi còn dư 2–3 lần.",
+        "Khởi động 5–10 phút (đi bộ nhanh, xoay khớp), giãn nhẹ cuối buổi."
+      ],
+      "prog": [
+        "Chỉ tăng tạ khi làm đủ số lần ở tất cả các hiệp với kỹ thuật chuẩn.",
+        "Mỗi lần tăng nhỏ: 1–2,5 kg cho bài thân dưới, 1 kg cho bài thân trên.",
+        "Ghi lại tạ và số lần mỗi buổi. Không có sổ tập thì khó biết mình có tiến bộ hay không."
+      ],
+      "tech": [
+        "Học bài với tạ rất nhẹ (hoặc không tạ) trước, quay video nghiêng người để tự kiểm tra.",
+        "Giữ lưng trung tính, siết bụng, kiểm soát chiều xuống 2–3 giây.",
+        "Nên nhờ huấn luyện viên chỉnh động tác 1–2 buổi đầu, nhất là squat và deadlift.",
+        "Đau nhói ở khớp thì dừng. Mỏi cơ thì bình thường."
+      ],
+      "eq": [
+        {
+          "n": "Goblet squat",
+          "d": "Cầm 1 tạ tạ ấm trước ngực, ngồi sâu, gối thẳng hướng mũi chân",
+          "t": "Chân, mông"
+        },
+        {
+          "n": "Leg press hoặc hack squat",
+          "d": "Máy có điểm tựa, ít rủi ro cho lưng hơn squat tạ đòn",
+          "t": "Chân"
+        },
+        {
+          "n": "Chest press máy / đẩy tạ đơn",
+          "d": "Học đường đẩy trước khi lên tạ đòn",
+          "t": "Ngực, vai trước, tay sau"
+        },
+        {
+          "n": "Lat pulldown",
+          "d": "Kéo xà xuống ngang ngực trên, không ngả người",
+          "t": "Lưng xô"
+        },
+        {
+          "n": "Seated row",
+          "d": "Ép bả vai về sau, không nhún vai",
+          "t": "Lưng giữa"
+        },
+        {
+          "n": "Romanian deadlift tạ nhẹ",
+          "d": "Đẩy hông ra sau, lưng phẳng, tạ sát chân",
+          "t": "Đùi sau, mông"
+        }
+      ],
+      "bw": [
+        {
+          "n": "Squat dùng ghế",
+          "d": "Ngồi chạm ghế rồi đứng lên, chống gót",
+          "t": "Chân, mông"
+        },
+        {
+          "n": "Chống đẩy trên bàn/tường",
+          "d": "Hạ thấp dần độ nghiêng khi khỏe lên",
+          "t": "Ngực, tay sau"
+        },
+        {
+          "n": "Hip hinge / good morning",
+          "d": "Tay sau gáy, gập hông, lưng phẳng",
+          "t": "Đùi sau, mông"
+        },
+        {
+          "n": "Plank 20–40 giây",
+          "d": "Thân thẳng, không võng lưng",
+          "t": "Core"
+        },
+        {
+          "n": "Glute bridge",
+          "d": "Nằm ngửa, nâng hông, siết mông ở đỉnh",
+          "t": "Mông"
+        },
+        {
+          "n": "Bird dog",
+          "d": "Duỗi tay chân đối bên, giữ lưng yên",
+          "t": "Core, lưng dưới"
+        }
+      ]
+    },
+    "Có kinh nghiệm": {
+      "goal": "Tập 1–3 năm: tăng sức mạnh và cơ bắp bằng chương trình chia nhóm cơ, vượt qua giai đoạn chững lại.",
+      "sched": [
+        "Upper/Lower 4 buổi/tuần, hoặc Push/Pull/Legs 5–6 buổi/tuần.",
+        "Bài nặng (squat, bench, deadlift, row): 3–5 hiệp × 5–8 lần. Bài bổ trợ: 2–4 hiệp × 8–15 lần.",
+        "Mỗi nhóm cơ khoảng 10–20 hiệp/tuần, tập mỗi nhóm 2 lần/tuần."
+      ],
+      "prog": [
+        "Tăng tiến kép: tăng số lần trong khoảng quy định, đủ mức trên thì tăng tạ 2,5–5%.",
+        "Dùng RPE/RIR: hầu hết hiệp dừng khi còn dư 1–3 lần, hiệp cuối có thể sát giới hạn.",
+        "Cứ 4–8 tuần có thể có tuần nhẹ (deload) giảm khoảng 40–50% khối lượng."
+      ],
+      "tech": [
+        "Giữ nhịp 2–3 giây xuống, đẩy lên có kiểm soát; biên độ đầy đủ.",
+        "Tập trung kết nối cơ–não với các nhóm cơ yếu (vai sau, đùi sau, mông).",
+        "Dùng đai, dây kéo cổ tay có chọn lọc, không để thành chỗ dựa mọi hiệp."
+      ],
+      "eq": [
+        {
+          "n": "Back squat / front squat",
+          "d": "Tạ đòn trên giá, ngồi ngang hoặc sâu hơn, gối theo hướng mũi chân",
+          "t": "Chân"
+        },
+        {
+          "n": "Bench press / incline press",
+          "d": "Bả vai ép, chân chống đất, đường đẩy hơi chéo",
+          "t": "Ngực"
+        },
+        {
+          "n": "Deadlift / RDL",
+          "d": "Lưng trung tính, kéo tạ sát người",
+          "t": "Lưng, đùi sau"
+        },
+        {
+          "n": "Barbell/dumbbell row",
+          "d": "Kéo về bụng dưới, thân ổn định",
+          "t": "Lưng"
+        },
+        {
+          "n": "Overhead press",
+          "d": "Siết bụng và mông, đầu qua tạ khi đẩy",
+          "t": "Vai"
+        },
+        {
+          "n": "Pull-up có thêm tạ",
+          "d": "Xuống hết biên độ, không đung đưa",
+          "t": "Lưng xô, tay trước"
+        }
+      ],
+      "bw": [
+        {
+          "n": "Pistol squat có trợ lực",
+          "d": "Giữ dây hoặc cột, tăng dần độ sâu",
+          "t": "Chân"
+        },
+        {
+          "n": "Chống đẩy tư thế khó",
+          "d": "Chân kê cao, một tay, hoặc archer",
+          "t": "Ngực, vai"
+        },
+        {
+          "n": "Pull-up / chin-up",
+          "d": "Dùng xà đơn hoặc xà ở công viên",
+          "t": "Lưng, tay"
+        },
+        {
+          "n": "Bulgarian split squat",
+          "d": "Chân sau kê ghế, tập từng chân",
+          "t": "Chân, mông"
+        },
+        {
+          "n": "Hollow hold, L-sit",
+          "d": "Dùng sàn hoặc hai ghế",
+          "t": "Core"
+        },
+        {
+          "n": "Nordic curl hỗ trợ",
+          "d": "Có người giữ chân, hạ chậm",
+          "t": "Đùi sau"
+        }
+      ]
+    },
+    "Lão làng": {
+      "goal": "Trên 3–5 năm: đã gần mức sinh lý tối ưu nên cần chu kỳ hóa, theo dõi mệt mỏi, và bảo vệ khớp để tập lâu dài.",
+      "sched": [
+        "Chu kỳ hóa theo khối: tích lũy khối lượng 4–6 tuần, tăng cường độ 3–4 tuần, deload 1 tuần.",
+        "Có thể chuyên hóa nhóm cơ yếu bằng cách tăng khối lượng ở nhóm đó, giữ nhóm khác ở mức duy trì.",
+        "Cần 1–2 ngày nghỉ hẳn mỗi tuần, ngủ ít nhất 7 giờ."
+      ],
+      "prog": [
+        "Tiến bộ chậm theo tháng, không theo tuần; mục tiêu thực tế là 1–2% cường độ mỗi tháng.",
+        "Dùng kỹ thuật nâng cao (drop set, rest-pause, tempo) có chọn lọc, không dùng ở mọi bài.",
+        "Theo dõi nhịp tim lúc nghỉ, giấc ngủ, mức độ mệt. Chỉ số xấu đi liên tục thì giảm khối lượng."
+      ],
+      "tech": [
+        "Kiểm tra lại kỹ thuật định kỳ bằng video, vì thói quen xấu tích tụ qua nhiều năm.",
+        "Đưa vào các bài bảo vệ vai, khuỷu, gối: xoay ngoài vai, tạ đơn nhẹ cho cổ tay, cơ khép/dạng hông.",
+        "Đau khớp dai dẳng thì đi khám, không tập “vượt qua”."
+      ],
+      "eq": [
+        {
+          "n": "Pause squat / tempo squat",
+          "d": "Dừng 1–2 giây ở đáy để khóa kỹ thuật và sức mạnh",
+          "t": "Chân"
+        },
+        {
+          "n": "Deficit deadlift, block pull",
+          "d": "Biến thể thay đổi biên độ để sửa điểm yếu",
+          "t": "Lưng, chân"
+        },
+        {
+          "n": "Dumbbell bench, cable fly",
+          "d": "Biên độ lớn, giảm tải cho vai",
+          "t": "Ngực"
+        },
+        {
+          "n": "Single-arm cable row",
+          "d": "Từng tay, chống xoay thân",
+          "t": "Lưng"
+        },
+        {
+          "n": "Face pull, rear delt fly",
+          "d": "Giữ vai khỏe và cân bằng",
+          "t": "Vai sau, xoay vai"
+        },
+        {
+          "n": "Sled push/pull",
+          "d": "Tải cao mà ít gây phá cơ",
+          "t": "Chân, thể lực"
+        }
+      ],
+      "bw": [
+        {
+          "n": "Calisthenics nâng cao",
+          "d": "Muscle-up, handstand push-up, front lever theo lộ trình",
+          "t": "Toàn thân"
+        },
+        {
+          "n": "Tempo bodyweight",
+          "d": "Hạ 4–5 giây, dừng 2 giây để tăng cường độ",
+          "t": "Toàn thân"
+        },
+        {
+          "n": "Single-leg RDL không tạ",
+          "d": "Giữ thăng bằng, hông vuông góc",
+          "t": "Đùi sau, mông"
+        },
+        {
+          "n": "Dragon flag tiến bậc",
+          "d": "Bắt đầu từ gập gối",
+          "t": "Core"
+        },
+        {
+          "n": "Mobility flow 10 phút",
+          "d": "Hông, vai, cột sống ngực",
+          "t": "Linh hoạt"
+        }
+      ]
+    }
+  },
+  "kids": {
+    "3–6 tuổi": {
+      "why": "Đây là giai đoạn học vận động cơ bản. Hệ thần kinh phát triển mạnh nên trẻ cần nhiều trải nghiệm đa dạng. Cơ và xương còn non, vì vậy chơi vận động tự do hiệu quả hơn bài tập có cấu trúc.",
+      "eq": [
+        {
+          "n": "Chạy, nhảy, leo trèo ở sân chơi",
+          "d": "Kích thích xương và thăng bằng",
+          "t": "Thể lực"
+        },
+        {
+          "n": "Đi trên thanh cân bằng/xà gánh thấp",
+          "d": "Giúp ổn định bàn chân",
+          "t": "Bàn chân"
+        },
+        {
+          "n": "Ném bắt bóng",
+          "d": "Phối hợp tay mắt",
+          "t": "Phối hợp"
+        }
+      ],
+      "bw": [
+        {
+          "n": "Đi như gấu, nhảy như ếch",
+          "d": "Trò chơi bắt chước thú",
+          "t": "Sức mạnh thân"
+        },
+        {
+          "n": "Đi nhón chân, đi trên gót",
+          "d": "Làm khỏe cơ bàn chân và cẳng chân",
+          "t": "Bàn chân"
+        },
+        {
+          "n": "Nhảy lò cò",
+          "d": "Thăng bằng 1 chân",
+          "t": "Chân, thăng bằng"
+        }
+      ]
+    },
+    "7–10 tuổi": {
+      "why": "Trẻ học kỹ thuật nhanh, đây là “giai đoạn vàng” để học đúng tư thế. Cột sống và bàn chân vẫn đang định hình nên việc tập tư thế và cơ lưng rất quan trọng. Chưa nên tập tạ nặng.",
+      "eq": [
+        {
+          "n": "Bơi lội",
+          "d": "Toàn thân, tốt cho cột sống",
+          "t": "Thể lực, tư thế"
+        },
+        {
+          "n": "Treo xà, leo dây",
+          "d": "Kéo giãn cột sống, khỏe tay",
+          "t": "Lưng, tay"
+        },
+        {
+          "n": "Nhảy dây",
+          "d": "Phản xạ, nhịp tim, xương chân",
+          "t": "Chân, thể lực"
+        }
+      ],
+      "bw": [
+        {
+          "n": "Superman nằm sấp",
+          "d": "Nâng tay chân 3–5 giây",
+          "t": "Lưng dưới"
+        },
+        {
+          "n": "Plank gối hoặc gập khuỷu",
+          "d": "10–20 giây",
+          "t": "Core"
+        },
+        {
+          "n": "Squat không tạ",
+          "d": "Chống gót, lưng thẳng",
+          "t": "Chân, mông"
+        }
+      ]
+    },
+    "11–14 tuổi": {
+      "why": "Giai đoạn dậy thì và tăng chiều cao nhanh. Tăng trưởng nhanh khiến cơ thể mất cân đối tạm thời, cột sống dễ cong. Có thể bắt đầu tạ nhẹ có người giám sát để học kỹ thuật.",
+      "eq": [
+        {
+          "n": "Tạ nhẹ, dây kháng lực",
+          "d": "Học squat, hip hinge, row với tải nhẹ",
+          "t": "Toàn thân"
+        },
+        {
+          "n": "Xà đơn",
+          "d": "Treo và kéo xà có hỗ trợ",
+          "t": "Lưng, tay"
+        },
+        {
+          "n": "Bóng rổ, bóng chuyền, bơi",
+          "d": "Nhảy và kéo giãn tự nhiên",
+          "t": "Chiều cao, thể lực"
+        }
+      ],
+      "bw": [
+        {
+          "n": "Chống đẩy",
+          "d": "Từ quỳ lên chống đẩy chuẩn",
+          "t": "Ngực, tay"
+        },
+        {
+          "n": "Wall angel",
+          "d": "Lưng áp tường, trượt tay lên xuống",
+          "t": "Vai, lưng trên"
+        },
+        {
+          "n": "Dead bug",
+          "d": "Nằm ngửa, hạ tay chân đối bên",
+          "t": "Core"
+        }
+      ]
+    },
+    "15–17 tuổi": {
+      "why": "Tạng cơ thể gần trưởng thành, sụn tăng trưởng chuẩn bị đóng. Có thể tập có cấu trúc như người mới, ưu tiên kỹ thuật và tăng tiến chậm, không thử mức tạ tối đa.",
+      "eq": [
+        {
+          "n": "Chương trình toàn thân 2–3 buổi/tuần",
+          "d": "Dùng mục “Mới tập” ở trang Người lớn",
+          "t": "Toàn thân"
+        },
+        {
+          "n": "Leg press, row máy",
+          "d": "Tải vừa phải, 10–15 lần",
+          "t": "Chân, lưng"
+        },
+        {
+          "n": "Chạy, đạp xe",
+          "d": "Sức bền tim phổi",
+          "t": "Thể lực"
+        }
+      ],
+      "bw": [
+        {
+          "n": "Squat, lunge",
+          "d": "3 hiệp × 12–15",
+          "t": "Chân"
+        },
+        {
+          "n": "Chống đẩy, hít xà",
+          "d": "Tăng số lần trước khi thêm tải",
+          "t": "Thân trên"
+        },
+        {
+          "n": "Plank 30–45 giây",
+          "d": "Giữ thân thẳng",
+          "t": "Core"
+        }
+      ]
+    }
+  },
+  "kidsNotice": "Với trẻ em: tập tạ có giám sát là an toàn nếu tải nhẹ và kỹ thuật đúng. Không ép trẻ tập nặng hay kiêng ăn để giảm cân. Trẻ đang đau, vẹo cột sống hoặc có bệnh nền cần được bác sĩ đánh giá trước.",
+  "conditions": [
+    {
+      "title": "Phát triển chiều cao",
+      "description": "Chiều cao phần lớn do di truyền (khoảng 80%). Phần còn lại do ngủ đủ, dinh dưỡng đủ đạm và canxi, vitamin D, và vận động. Tập đúng cách không làm còi xương, nhưng không có bài tập nào “kéo dài xương” vượt khả năng di truyền.",
+      "tips": [
+        "Treo xà 10–20 giây × 3 lần: kéo giãn cột sống (nhẹ, không giật).",
+        "Bơi, nhảy dây, bóng rổ: tải lực lên xương kích thích xương dày.",
+        "Ngủ 9–12 giờ (6–12 tuổi), 8–10 giờ (13–18 tuổi) theo khuyến nghị AASM; hormone tăng trưởng tiết nhiều khi ngủ sâu. Xem chi tiết ở tab Chiều cao.",
+        "Nếu đường tăng trưởng của trẻ đi xuống hoặc đi ngang trên biểu đồ, hoặc trẻ thấp rõ rệt so với bạn cùng tuổi, hãy đi khám."
+      ]
+    },
+    {
+      "title": "Bàn chân bẹt",
+      "description": "Trẻ dưới 6 tuổi thường có bàn chân bẹt sinh lý và thường tự cải thiện. Nếu trẻ lớn hơn vẫn bẹt, đau chân, đi mau mỏi hoặc gót chân đổ vào trong, nên khám chuyên khoa.",
+      "tips": [
+        "Đi chân trần trên cát, cỏ, thảm xốp.",
+        "Short foot: co vòm bàn chân mà không co ngón.",
+        "Nhặt khăn/bi bằng ngón chân, đi nhón gót 10–15 bước.",
+        "Nâng gót: đứng bậc thang, nhón lên hạ xuống 10–15 lần.",
+        "Chọn giày vừa vặn, có hỗ trợ vòm; không nên tự mua đế chỉnh hình mà chưa khám."
+      ]
+    },
+    {
+      "title": "Gù lưng",
+      "description": "Tư thế gù thường do ngồi học lâu, cặp nặng. Nếu cột sống cứng, không duỗi thẳng được khi nằm sấp hoặc đau thì cần khám để loại trừ Scheuermann hay vẹo cột sống.",
+      "tips": [
+        "Wall angel 2 × 10 lần.",
+        "Superman và chữ Y nằm sấp 3 × 8–10 lần.",
+        "Kéo dây kháng lực về sau (row), kéo mở ngực (pull-apart).",
+        "Giãn cơ ngực ở khung cửa 20–30 giây.",
+        "Đứng dậy vận động mỗi 30–45 phút khi học; cặp không quá 10–15% cân nặng."
+      ]
+    },
+    {
+      "title": "Võng lưng",
+      "description": "Thường do cơ gập hông và lưng dưới căng, cơ bụng và mông yếu, hoặc bụng to. Hay gặp ở trẻ mới lớn; trẻ nhỏ có cong nhẹ là bình thường.",
+      "tips": [
+        "Glute bridge 3 × 10–12 lần.",
+        "Dead bug và plank gối 3 × 15–30 giây.",
+        "Giãn cơ gập hông tư thế quỳ một gối.",
+        "Mèo–bò (cat-cow) chậm để cử động cột sống.",
+        "Tránh bài nâng chân thẳng khi bụng yếu vì làm lưng dưới võng thêm."
+      ]
+    }
+  ],
+  "height": {
+    "notice": "Dành cho phụ huynh: khoảng 80% chiều cao do di truyền. Phần còn lại phụ thuộc dinh dưỡng, giấc ngủ, vận động và sức khỏe. Không có bài tập, thuốc hay vitamin nào được chứng minh làm trẻ cao vượt tiềm năng của gen. Mục tiêu hợp lý là giúp trẻ đạt được chiều cao tối đa của chính mình, đồng thời có tư thế tốt và thể lực tốt.",
+    "sections": {
+      "s1": {
+        "title": "Ước lượng chiều cao tham khảo"
+      },
+      "s2": {
+        "title": "Bốn việc có tác dụng thật",
+        "blocks": [
+          {
+            "type": "panel",
+            "alert": false,
+            "children": [
+              {
+                "type": "heading",
+                "text": "Vận động đủ và đúng loại"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Theo WHO, trẻ 5–17 tuổi nên vận động vừa đến mạnh ít nhất 60 phút mỗi ngày.",
+                  "Trong tuần cần có hoạt động tăng cơ và xương ít nhất 3 lần: nhảy, chạy, leo trèo, bài tập sức mạnh bằng cơ thể.",
+                  "Hạn chế thời gian ngồi và xem màn hình giải trí.",
+                  "Bắt đầu từ ít rồi tăng dần; điều quan trọng là trẻ thấy vui để duy trì."
+                ]
+              }
+            ]
+          },
+          {
+            "type": "panel",
+            "alert": false,
+            "children": [
+              {
+                "type": "heading",
+                "text": "Ngủ đủ giờ"
+              },
+              {
+                "type": "text",
+                "text": "Hormone tăng trưởng tiết nhiều khi ngủ sâu. Giờ ngủ khuyến nghị của AASM, được Viện Nhi khoa Hoa Kỳ ủng hộ:"
+              },
+              {
+                "type": "table",
+                "headers": [
+                  "Tuổi",
+                  "Giờ ngủ mỗi 24 giờ"
+                ],
+                "rows": [
+                  [
+                    {
+                      "text": "3–5 tuổi"
+                    },
+                    {
+                      "text": "10–13 giờ (gồm ngủ trưa)"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "6–12 tuổi"
+                    },
+                    {
+                      "text": "9–12 giờ"
+                    }
+                  ],
+                  [
+                    {
+                      "text": "13–18 tuổi"
+                    },
+                    {
+                      "text": "8–10 giờ"
+                    }
+                  ]
+                ]
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Giữ giờ ngủ và giờ dậy đều đặn, kể cả cuối tuần.",
+                  "Tắt màn hình ít nhất 1 giờ trước khi ngủ và không để thiết bị trong phòng ngủ.",
+                  "Tuổi dậy thì đồng hồ sinh học lùi muộn nên thiếu niên cần nhiều sự hỗ trợ để ngủ đúng giờ."
+                ]
+              }
+            ]
+          },
+          {
+            "type": "panel",
+            "alert": false,
+            "children": [
+              {
+                "type": "heading",
+                "text": "Ăn đủ chất, không ép ăn"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Thiếu đạm, vitamin D, vitamin A hoặc khoáng chất có thể làm hạn chế tăng trưởng, nên bữa ăn cần đủ đạm (trứng, cá, thịt, đậu, sữa), canxi (sữa, sữa chua, đậu hũ, cá nhỏ), rau và trái cây.",
+                  "Chưa có vitamin hay thực phẩm bổ sung nào được chứng minh làm tăng chiều cao.",
+                  "Ép ăn thêm hoặc cho uống thêm vitamin không làm trẻ cao hơn và có thể gây thừa cân.",
+                  "Chỉ bổ sung vitamin khi bác sĩ chỉ định."
+                ]
+              }
+            ]
+          },
+          {
+            "type": "panel",
+            "alert": false,
+            "children": [
+              {
+                "type": "heading",
+                "text": "Tư thế và theo dõi định kỳ"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Tư thế tốt giúp trẻ đứng thẳng, nhìn cao hơn thực tế, nhưng không làm xương dài ra.",
+                  "Đo chiều cao 3–6 tháng/lần, cùng giờ, bỏ giày, đứng sát tường; ghi lại để thấy xu hướng.",
+                  "Mang cặp vừa sức, đứng dậy vận động mỗi 30–45 phút khi học."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "s3": {
+        "title": "Lịch tập tuần mẫu"
+      },
+      "s4": {
+        "title": "Bài tập chi tiết: phụ huynh xem gì, bé làm sao"
+      },
+      "s5": {
+        "title": "Hoạt động khác giúp bé phát triển thêm"
+      },
+      "s6": {
+        "title": "Bé sẽ chững và ngừng cao ở độ tuổi nào?",
+        "blocks": [
+          {
+            "type": "text",
+            "text": "Mỗi bé dậy thì sớm muộn khác nhau, nên các mốc dưới đây là mức trung bình từ các nguồn y khoa lớn, không phải ngày hẹn cố định."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Giai đoạn",
+              "Bé gái",
+              "Bé trai"
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Trước dậy thì (từ 2 tuổi)"
+                },
+                {
+                  "text": "Tăng khá đều, khoảng 5 cm mỗi năm (Mayo Clinic). Giai đoạn này chững lại nhẹ là bình thường.",
+                  "span": 2
+                }
+              ],
+              [
+                {
+                  "text": "Bắt đầu dậy thì"
+                },
+                {
+                  "text": "Thường 8–13 tuổi"
+                },
+                {
+                  "text": "Thường 10–13 tuổi"
+                }
+              ],
+              [
+                {
+                  "text": "Tăng vọt chiều cao"
+                },
+                {
+                  "text": "Khoảng 9,5–13,5 tuổi, đỉnh ở 11–12,5 tuổi, có thể tăng tới khoảng 9 cm trong năm đỉnh"
+                },
+                {
+                  "text": "Khoảng 12–16 tuổi, đỉnh ở 13–14 tuổi, có thể tăng hơn 10 cm trong năm đỉnh"
+                }
+              ],
+              [
+                {
+                  "text": "Chậm lại rõ rệt"
+                },
+                {
+                  "text": "Sau lần có kinh đầu tiên thường chỉ cao thêm khoảng 2,5–5 cm"
+                },
+                {
+                  "text": "Khi vỡ giọng và bắt đầu mọc râu thường đã gần xong"
+                }
+              ],
+              [
+                {
+                  "text": "Thường ngừng cao"
+                },
+                {
+                  "text": "Khoảng 13–15 tuổi"
+                },
+                {
+                  "text": "Khoảng 15–17 tuổi, phần lớn đến 16–18 tuổi"
+                }
+              ]
+            ]
+          },
+          {
+            "type": "list",
+            "items": [
+              "Quy tắc dễ nhớ: trẻ thường cao thêm khoảng 2 năm sau giai đoạn tăng vọt nhanh nhất (Duke Health).",
+              "Sụn tăng trưởng thường đã đóng khi dậy thì kết thúc, thường trước khoảng 18 tuổi. Bé trai hiếm khi cao thêm quá khoảng 2,5 cm sau 18 tuổi, và không có bằng chứng về việc cao thêm sau 25 tuổi (Cleveland Clinic).",
+              "Sau khi sụn đóng, chiều cao gần như không đổi dù tập luyện hay ăn uống thế nào. Vận động vẫn tốt cho sức khỏe, tư thế và thể lực."
+            ]
+          },
+          {
+            "type": "panel",
+            "alert": false,
+            "children": [
+              {
+                "type": "heading",
+                "text": "Phụ huynh nên làm gì ở từng giai đoạn"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Trước dậy thì: xây thói quen ngủ, ăn, vận động; đo chiều cao 3–6 tháng/lần và ghi lại.",
+                  "Giai đoạn tăng vọt: ưu tiên ngủ đủ, ăn đủ bữa, không cho bé ăn kiêng. Cơ thể đang cần nhiều năng lượng để lớn.",
+                  "Ghi lại ngày có kinh đầu tiên của bé gái và thời điểm vỡ giọng của bé trai để biết bé đang ở đâu trên các mốc trên.",
+                  "Gần cuối dậy thì: chiều cao chậm dần là bình thường, chuyển trọng tâm sang sức mạnh, tư thế và thói quen vận động lâu dài."
+                ]
+              }
+            ]
+          },
+          {
+            "type": "panel",
+            "alert": true,
+            "children": [
+              {
+                "type": "heading",
+                "text": "Chững theo hướng cần lưu ý"
+              },
+              {
+                "type": "list",
+                "items": [
+                  "Dậy thì sớm: bé gái có ngực phát triển trước 8 tuổi, bé trai có tinh hoàn to lên trước 9 tuổi. Nếu không được điều trị, sụn có thể đóng sớm và trẻ thấp hơn dự kiến (MSD Manual).",
+                  "Dậy thì muộn: nhiều bé chỉ là \"nở muộn\", tăng vọt muộn rồi bắt kịp. Với bé trai, nếu đến 14 tuổi đã có dấu hiệu dậy thì khác thì thường vẫn đạt chiều cao đầy đủ (Cleveland Clinic). Nếu chưa có dấu hiệu nào, hãy đi khám.",
+                  "Ăn kiêng hoặc rối loạn ăn uống ở tuổi dậy thì có thể làm mất cú tăng vọt, và khi sụn đã đóng thì không bù lại được (Mayo Clinic)."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "s7": {
+        "title": "Khi nào nên đưa trẻ đi khám",
+        "blocks": [
+          {
+            "type": "panel",
+            "alert": true,
+            "children": [
+              {
+                "type": "list",
+                "items": [
+                  "Đường tăng trưởng đi xuống hoặc đi ngang trên biểu đồ qua nhiều lần đo.",
+                  "Trẻ thấp rõ rệt so với bạn cùng tuổi và so với chiều cao bố mẹ.",
+                  "Trước đây tăng bình thường nhưng gần đây chậm lại.",
+                  "Dậy thì sớm hoặc muộn so với bạn bè, hoặc trẻ hay đau xương, đau lưng, đi khập khiễng.",
+                  "Không tự cho trẻ dùng hormone hoặc thuốc tăng chiều cao khi chưa có chỉ định của bác sĩ."
+                ]
+              },
+              {
+                "type": "text",
+                "text": "Bác sĩ có thể kiểm tra các nguyên nhân như suy giáp hoặc thiếu hormone tăng trưởng. Sau khi sụn tăng trưởng đã đóng, thường rất khó tăng thêm chiều cao."
+              }
+            ]
+          }
+        ]
+      },
+      "s8": {
+        "title": "Đọc thêm từ nguồn lớn"
+      }
+    },
+    "calculatorIntro": "Công thức phổ biến: lấy trung bình chiều cao bố và mẹ, rồi cộng 6,5 cm với bé trai hoặc trừ 6,5 cm với bé gái.",
+    "calculatorNote": "Đây chỉ là ước lượng thô, kết quả thực tế có thể lệch đáng kể. Bác sĩ còn xét thêm biểu đồ tăng trưởng, giai đoạn dậy thì và tuổi xương.",
+    "weekIntro": "Chọn nhóm tuổi. Buổi có cấu trúc dưới đây cộng với vận động tự do trong ngày để đạt khoảng 60 phút hoặc hơn.",
+    "exercisesIntro": "Hình là sơ đồ đơn giản, nhìn từ bên cạnh. Link mở kết quả tìm kiếm YouTube, hãy chọn video của huấn luyện viên hoặc bác sĩ vật lý trị liệu có chuyên môn.",
+    "activitiesIntro": "Các môn này bổ sung cho phần Bài tập chi tiết, giúp trẻ đủ 60 phút vận động mỗi ngày và duy trì lâu vì vui. Chúng không làm trẻ cao hơn mức gen cho phép.",
+    "weeks": {
+      "5–9 tuổi": [
+        [
+          "Thứ 2",
+          "Trò chơi nhảy: nhảy dây, lò cò, nhảy ô, đuổi bắt",
+          "45 phút"
+        ],
+        [
+          "Thứ 3",
+          "Bơi hoặc đạp xe có người lớn đi cùng",
+          "45–60 phút"
+        ],
+        [
+          "Thứ 4",
+          "Sức mạnh bằng cơ thể: squat, bò như gấu, superman, plank gối",
+          "45 phút"
+        ],
+        [
+          "Thứ 5",
+          "Chơi bóng: ném bắt, đá bóng, bóng rổ mini",
+          "45 phút"
+        ],
+        [
+          "Thứ 6",
+          "Treo xà, thăng bằng, giãn cơ nhẹ",
+          "30–45 phút"
+        ],
+        [
+          "Thứ 7",
+          "Chơi ngoài trời cùng gia đình: công viên, leo trèo",
+          "60 phút"
+        ],
+        [
+          "Chủ nhật",
+          "Nghỉ chủ động: đi dạo, chơi tự do",
+          "Tùy ý"
+        ]
+      ],
+      "10–13 tuổi": [
+        [
+          "Thứ 2",
+          "Nhảy dây và chạy ngắn có khởi động",
+          "45 phút"
+        ],
+        [
+          "Thứ 3",
+          "Bơi",
+          "45–60 phút"
+        ],
+        [
+          "Thứ 4",
+          "Sức mạnh nhẹ: squat, chống đẩy, plank, kéo dây kháng lực",
+          "45–60 phút"
+        ],
+        [
+          "Thứ 5",
+          "Bóng rổ hoặc bóng chuyền",
+          "60 phút"
+        ],
+        [
+          "Thứ 6",
+          "Tư thế và giãn cơ: superman, dead bug, wall angel, treo xà",
+          "45 phút"
+        ],
+        [
+          "Thứ 7",
+          "Đạp xe, đi bộ đường dài nhẹ hoặc môn trẻ thích",
+          "60 phút"
+        ],
+        [
+          "Chủ nhật",
+          "Nghỉ chủ động",
+          "Tùy ý"
+        ]
+      ],
+      "14–17 tuổi": [
+        [
+          "Thứ 2",
+          "Sức mạnh toàn thân A: squat, chống đẩy, row, plank",
+          "45–60 phút"
+        ],
+        [
+          "Thứ 3",
+          "Chạy bền nhẹ hoặc bơi",
+          "45 phút"
+        ],
+        [
+          "Thứ 4",
+          "Nhảy dây và thể thao có bóng",
+          "45–60 phút"
+        ],
+        [
+          "Thứ 5",
+          "Sức mạnh toàn thân B: lunge, hinge, kéo, plank",
+          "45–60 phút"
+        ],
+        [
+          "Thứ 6",
+          "Tư thế và mobility: superman, wall angel, treo xà, giãn cơ",
+          "45 phút"
+        ],
+        [
+          "Thứ 7",
+          "Môn thể thao yêu thích",
+          "60 phút"
+        ],
+        [
+          "Chủ nhật",
+          "Nghỉ chủ động, ngủ đủ",
+          "Tùy ý"
+        ]
+      ]
+    },
+    "exercises": [
+      [
+        "Treo xà",
+        "Hai tay nắm xà rộng bằng vai, thân thả lỏng, vai không nhún lên tai. Dùng ghế để lên xuống.",
+        "3 lần × 10–20 giây, nghỉ 30 giây; tăng dần đến 30 giây.",
+        "Kéo giãn nhẹ cột sống, cơ ngực và vai, giúp tư thế tốt hơn. Tác dụng chỉ tạm thời, không kéo dài xương.",
+        "Thân không đung đưa, tay không run mạnh, trẻ thả xuống xà an toàn.",
+        "Không treo đến kiệt sức, không nhảy xuống từ xà cao."
+      ],
+      [
+        "Nhảy dây",
+        "Nhảy nhẹ bằng mũi chân, khuỷu gần thân, xoay cổ tay, đáp nhẹ với gối hơi mềm.",
+        "3 hiệp × 1–2 phút (5–9 tuổi); 3–5 hiệp × 2 phút (10 tuổi trở lên), nghỉ 1 phút.",
+        "Nhảy là hoạt động chịu lực lên xương, được WHO đề cập trong khuyến nghị cho trẻ. Cũng tăng sức bền.",
+        "Đáp bằng mũi chân, êm, gối không khóa cứng, vai không gồng.",
+        "Tránh sàn bê tông cứng. Đau ống chân kéo dài thì nghỉ và đi khám."
+      ],
+      [
+        "Squat không tạ",
+        "Chân rộng bằng vai, ngồi xuống như ngồi ghế, gót chạm đất, gối theo hướng mũi chân, lưng thẳng.",
+        "2–3 hiệp × 10–15 lần.",
+        "Cơ chân và mông khỏe giúp trẻ chạy nhảy tốt và giữ tư thế đứng.",
+        "Gót không bật lên, gối không đổ vào trong, lưng không cong tròn.",
+        "Không thêm tạ nặng, không nảy ở đáy."
+      ],
+      [
+        "Superman nằm sấp",
+        "Nằm sấp, nâng nhẹ tay và chân lên khỏi sàn, giữ, rồi hạ chậm.",
+        "3 hiệp × 5–8 lần, giữ 3–5 giây.",
+        "Làm khỏe cơ duỗi lưng, giúp trẻ ngồi và đứng thẳng, giảm xu hướng gù.",
+        "Cổ ở vị trí tự nhiên, không ngửa ra sau.",
+        "Không nâng quá cao gây đau lưng dưới."
+      ],
+      [
+        "Plank gối",
+        "Chống khuỷu tay, gối chạm sàn, thân thành một đường, siết bụng, nhìn xuống sàn.",
+        "3 hiệp × 15–30 giây.",
+        "Cơ bụng và thân khỏe giúp cột sống ổn định khi đi, đứng, chạy.",
+        "Hông không võng xuống hay nhô cao.",
+        "Dừng ngay khi đau lưng dưới."
+      ],
+      [
+        "Wall angel",
+        "Lưng, mông, đầu áp tường, hai tay giơ như chữ W rồi trượt lên thành chữ Y.",
+        "2 hiệp × 8–10 lần.",
+        "Mở ngực, tăng linh hoạt vai và làm khỏe cơ lưng trên cho tư thế tốt.",
+        "Lưng dưới không võng khỏi tường, mu bàn tay chạm tường được.",
+        "Không ép nếu vai căng, chỉ trượt trong tầm thoải mái."
+      ]
+    ],
+    "activities": [
+      [
+        "Bơi",
+        "Bơi tự do hoặc bơi ngửa, luôn có người lớn trông.",
+        "2–3 buổi/tuần × 30–45 phút.",
+        "Vận động toàn thân, tăng sức bền, ít va đập khớp nên hợp với trẻ hay đau chân.",
+        "Thở đều, trẻ không lạnh run, có người giám sát.",
+        "Không để trẻ bơi một mình."
+      ],
+      [
+        "Bóng rổ / bóng chuyền",
+        "Môn có chạy, nhảy, vươn người. Chọn môn trẻ thích để duy trì lâu dài.",
+        "2–3 buổi/tuần × 45–60 phút.",
+        "Nhiều lần nhảy và đáp (chịu lực lên xương), và vui nên trẻ chịu tập lâu.",
+        "Có khởi động, giày vừa chân, đáp bằng gối mềm.",
+        "Không tập quá mức một môn khi trẻ đang đau."
+      ],
+      [
+        "Đạp xe, đi bộ nhanh",
+        "Đạp xe quanh khu phố, công viên hoặc đi bộ nhanh cùng gia đình, đội mũ bảo hiểm khi đạp xe.",
+        "3–5 buổi/tuần × 30–60 phút, tốc độ vừa phải, nói chuyện được.",
+        "Dễ duy trì mỗi ngày và giúp trẻ đủ 60 phút vận động theo khuyến nghị WHO.",
+        "Yên xe vừa chiều cao, lưng không gù, trẻ không thở dốc quá mức.",
+        "Tránh đường đông xe, tránh đạp xe sau tối."
+      ],
+      [
+        "Cầu lông, đá cầu",
+        "Môn có di chuyển, bật nhảy nhẹ và phối hợp tay mắt, có thể chơi theo nhóm hoặc cùng gia đình.",
+        "2–3 buổi/tuần × 30–60 phút.",
+        "Có nhiều bước chạy ngắn và nhảy nhẹ, tính vui cao nên trẻ muốn chơi tiếp.",
+        "Khởi động trước, giày vừa chân, đổi tay đánh hoặc chân đá để hai bên cơ thể cân bằng.",
+        "Dừng chơi nếu đau vai, khuỷu hoặc cổ chân."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Duke Health – sụn tăng trưởng đóng khi nào",
+        "url": "https://www.dukehealth.org/blog/growth-plates-what-you-need-know",
+        "description": "Trung bình bé gái ngừng cao khoảng 13–15 tuổi, bé trai khoảng 15–17 tuổi; quy tắc 2 năm sau giai đoạn tăng vọt."
+      },
+      {
+        "title": "Cleveland Clinic – khi nào nam giới ngừng cao",
+        "url": "https://health.clevelandclinic.org/when-do-men-stop-growing",
+        "description": "Bé trai thường đạt chiều cao trưởng thành ở 16–18 tuổi; dậy thì muộn và khi nào cần hỏi bác sĩ."
+      },
+      {
+        "title": "MSD Manual – tăng trưởng thể chất tuổi vị thành niên",
+        "url": "https://www.msdmanuals.com/professional/pediatrics/growth-and-development/physical-growth-and-sexual-maturation-of-adolescents",
+        "description": "Độ tuổi và tốc độ tăng vọt, dậy thì sớm và muộn. Tài liệu viết cho người làm y tế, có thể khó đọc."
+      },
+      {
+        "title": "Mayo Clinic – theo dõi chiều cao của trẻ",
+        "url": "https://newsnetwork.mayoclinic.org/?p=40094",
+        "description": "Tốc độ tăng thông thường sau 2 tuổi và vì sao ăn kiêng ở tuổi dậy thì có thể làm mất phần chiều cao."
+      },
+      {
+        "title": "Healthline – bé gái ngừng cao khi nào",
+        "url": "https://www.healthline.com/health/when-do-girls-stop-growing",
+        "description": "Mốc tuổi tăng vọt và ngừng cao ở bé gái, liên hệ với lần có kinh đầu tiên."
+      },
+      {
+        "title": "Healthline – bé trai ngừng cao khi nào",
+        "url": "https://www.healthline.com/health/when-do-boys-stop-growing",
+        "description": "Mốc tuổi ở bé trai và vì sao dậy thì sớm hay muộn không đổi chiều cao cuối cùng."
+      },
+      {
+        "title": "WHO – vận động cho trẻ 5–17 tuổi",
+        "url": "https://who.int/initiatives/behealthy/physical-activity",
+        "description": "Ít nhất 60 phút/ngày vận động vừa đến mạnh, và có hoạt động tăng cơ, xương ít nhất 3 lần/tuần."
+      },
+      {
+        "title": "WHO – hướng dẫn đầy đủ (NCBI Bookshelf)",
+        "url": "https://ncbi.nlm.nih.gov/books/NBK566046",
+        "description": "Nội dung khuyến nghị gốc, kèm bằng chứng. Nêu rằng nhảy, chạy, xoay người là các hoạt động chịu lực lên xương."
+      },
+      {
+        "title": "NHLBI (Mỹ) – ngủ bao nhiêu là đủ",
+        "url": "https://www.nhlbi.nih.gov/health/sleep-deprivation/how-much-sleep",
+        "description": "Bảng giờ ngủ theo tuổi, theo khuyến nghị AASM được AAP ủng hộ."
+      },
+      {
+        "title": "HealthyChildren.org (Viện Nhi khoa Hoa Kỳ)",
+        "url": "https://www.healthychildren.org/English/healthy-living/sleep/Pages/healthy-sleep-habits-how-many-hours-does-your-child-need.aspx",
+        "description": "Thói quen ngủ lành mạnh, gợi ý không để màn hình trong phòng ngủ."
+      },
+      {
+        "title": "KidsHealth – tăng trưởng 6–12 tuổi",
+        "url": "https://kidshealth.org/en/parents/growth-6-12.html",
+        "description": "Giải thích vì sao ép ăn hay bổ sung vitamin không làm trẻ cao hơn."
+      },
+      {
+        "title": "KidsHealth – tăng trưởng 13–18 tuổi",
+        "url": "https://kidshealth.org/CHW/en/parents/growth-13-to-18.html",
+        "description": "Dậy thì, tăng trưởng của thiếu niên và khi nào nên nói chuyện với bác sĩ."
+      },
+      {
+        "title": "Cleveland Clinic – chiều cao của trẻ",
+        "url": "https://health.clevelandclinic.org/child-growth-and-development",
+        "description": "Cách bác sĩ đọc biểu đồ tăng trưởng và các dấu hiệu cần khám."
+      },
+      {
+        "title": "Healthline – chiều cao có di truyền không",
+        "url": "https://www.healthline.com/health/is-height-genetic",
+        "description": "Tóm tắt các yếu tố ảnh hưởng chiều cao, công thức ước lượng theo chiều cao bố mẹ."
+      }
+    ]
+  },
+  "nutrition": {
+    "title": "Nguyên tắc ăn uống cơ bản",
+    "blocks": [
+      {
+        "type": "panel",
+        "alert": false,
+        "children": [
+          {
+            "type": "table",
+            "headers": [
+              "Mục tiêu",
+              "Năng lượng",
+              "Đạm"
+            ],
+            "rows": [
+              [
+                {
+                  "text": "Tăng cơ"
+                },
+                {
+                  "text": "Dư khoảng 250–500 kcal/ngày so với mức duy trì"
+                },
+                {
+                  "text": "1,6–2,2 g/kg cân nặng"
+                }
+              ],
+              [
+                {
+                  "text": "Giảm mỡ"
+                },
+                {
+                  "text": "Thiếu khoảng 300–500 kcal/ngày"
+                },
+                {
+                  "text": "1,8–2,4 g/kg"
+                }
+              ],
+              [
+                {
+                  "text": "Duy trì"
+                },
+                {
+                  "text": "Bằng mức duy trì"
+                },
+                {
+                  "text": "1,4–1,8 g/kg"
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "type": "panel",
+        "alert": false,
+        "children": [
+          {
+            "type": "heading",
+            "text": "Chọn gì"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Đạm: trứng, thịt nạc, cá, đậu hũ, sữa chua, đậu.",
+              "Tinh bột: cơm, khoai, yến mạch, bánh mì nguyên cám, nhiều hơn quanh giờ tập.",
+              "Chất béo: 20–35% năng lượng, ưu tiên dầu ô liu, cá béo, các loại hạt.",
+              "Rau củ và trái cây mỗi bữa; uống nước đủ, nước tiểu màu vàng nhạt.",
+              "Ngủ 7–9 giờ. Thiếu ngủ làm giảm phục hồi và tăng thèm ăn."
+            ]
+          }
+        ]
+      },
+      {
+        "type": "panel",
+        "alert": true,
+        "children": [
+          {
+            "type": "heading",
+            "text": "Lưu ý"
+          },
+          {
+            "type": "list",
+            "items": [
+              "Con số trên là mức khởi điểm; theo dõi cân nặng 2–3 tuần rồi chỉnh.",
+              "Bổ sung có bằng chứng tốt nhất: creatine monohydrate 3–5 g/ngày (người lớn khỏe mạnh), whey nếu thiếu đạm từ thức ăn. Đa số sản phẩm khác ít tác dụng.",
+              "Phụ nữ mang thai, người có bệnh thận, tiểu đường, rối loạn ăn uống: hỏi bác sĩ trước khi đổi chế độ.",
+              "Trẻ em và thiếu niên: ăn đủ bữa, không tính kcal để giảm cân, không dùng thực phẩm bổ sung dành cho người tập."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "references": [
+    {
+      "title": "Nguồn chuyên môn",
+      "description": "Examine.com (tóm tắt nghiên cứu dinh dưỡng và bổ sung), PubMed (nghiên cứu gốc), ACSM, NSCA (hướng dẫn tập luyện chuẩn)."
+    },
+    {
+      "title": "Kênh YouTube",
+      "description": "Jeff Nippard, Renaissance Periodization (RP), Squat University (kỹ thuật và phục hồi), Athlean-X (giải phẫu, cần đọc kỹ), Starting Strength cho nền tảng tạ đòn."
+    },
+    {
+      "title": "Trẻ em và y tế",
+      "description": "Hội Nhi khoa, Bệnh viện Nhi Đồng, Bệnh viện Chấn thương chỉnh hình; WHO về vận động trẻ em (ít nhất 60 phút/ngày)."
+    },
+    {
+      "title": "Huấn luyện viên",
+      "description": "Tìm người có chứng chỉ NASM, ACE, NSCA-CPT hoặc tương đương và có kinh nghiệm với nhóm tuổi của bạn."
+    },
+    {
+      "title": "Cách kiểm tra thông tin",
+      "description": "Xem nguồn có dẫn nghiên cứu không, có bán sản phẩm không, có hứa “nhanh, chắc chắn” không. Thông tin tốt thường nói rõ giới hạn."
+    }
+  ],
+  "illustrations": {
+    "lunge": [
+      {
+        "j": [
+          [
+            60,
+            18
+          ],
+          [
+            60,
+            28
+          ],
+          [
+            58,
+            42
+          ],
+          [
+            58,
+            54
+          ],
+          [
+            60,
+            54
+          ],
+          [
+            60,
+            72
+          ],
+          [
+            60,
+            88
+          ]
+        ]
+      },
+      {
+        "j": [
+          [
+            62,
+            26
+          ],
+          [
+            62,
+            36
+          ],
+          [
+            64,
+            50
+          ],
+          [
+            64,
+            62
+          ],
+          [
+            60,
+            58
+          ],
+          [
+            80,
+            68
+          ],
+          [
+            80,
+            88
+          ]
+        ],
+        "l": [
+          [
+            60,
+            58,
+            40,
+            78
+          ],
+          [
+            40,
+            78,
+            24,
+            86
+          ]
+        ]
+      }
+    ],
+    "squat": [
+      {
+        "j": [
+          [
+            60,
+            18
+          ],
+          [
+            60,
+            28
+          ],
+          [
+            58,
+            42
+          ],
+          [
+            58,
+            54
+          ],
+          [
+            60,
+            54
+          ],
+          [
+            60,
+            72
+          ],
+          [
+            60,
+            88
+          ]
+        ]
+      },
+      {
+        "j": [
+          [
+            66,
+            30
+          ],
+          [
+            62,
+            40
+          ],
+          [
+            76,
+            48
+          ],
+          [
+            90,
+            44
+          ],
+          [
+            46,
+            66
+          ],
+          [
+            72,
+            68
+          ],
+          [
+            64,
+            88
+          ]
+        ]
+      }
+    ],
+    "push": [
+      {
+        "j": [
+          [
+            20,
+            46
+          ],
+          [
+            30,
+            52
+          ],
+          [
+            30,
+            66
+          ],
+          [
+            30,
+            80
+          ],
+          [
+            62,
+            62
+          ],
+          [
+            82,
+            70
+          ],
+          [
+            102,
+            80
+          ]
+        ]
+      },
+      {
+        "j": [
+          [
+            20,
+            68
+          ],
+          [
+            30,
+            72
+          ],
+          [
+            44,
+            78
+          ],
+          [
+            30,
+            84
+          ],
+          [
+            62,
+            76
+          ],
+          [
+            82,
+            80
+          ],
+          [
+            102,
+            84
+          ]
+        ]
+      }
+    ],
+    "plank": [
+      {
+        "j": [
+          [
+            20,
+            62
+          ],
+          [
+            30,
+            66
+          ],
+          [
+            30,
+            80
+          ],
+          [
+            44,
+            80
+          ],
+          [
+            62,
+            70
+          ],
+          [
+            82,
+            76
+          ],
+          [
+            102,
+            82
+          ]
+        ]
+      }
+    ],
+    "bridge": [
+      {
+        "j": [
+          [
+            14,
+            80
+          ],
+          [
+            26,
+            82
+          ],
+          [
+            42,
+            84
+          ],
+          [
+            56,
+            84
+          ],
+          [
+            60,
+            84
+          ],
+          [
+            80,
+            66
+          ],
+          [
+            92,
+            86
+          ]
+        ]
+      },
+      {
+        "j": [
+          [
+            14,
+            80
+          ],
+          [
+            26,
+            82
+          ],
+          [
+            42,
+            84
+          ],
+          [
+            56,
+            84
+          ],
+          [
+            58,
+            60
+          ],
+          [
+            82,
+            66
+          ],
+          [
+            92,
+            86
+          ]
+        ]
+      }
+    ],
+    "hinge": [
+      {
+        "j": [
+          [
+            60,
+            18
+          ],
+          [
+            60,
+            28
+          ],
+          [
+            58,
+            42
+          ],
+          [
+            58,
+            54
+          ],
+          [
+            60,
+            54
+          ],
+          [
+            60,
+            72
+          ],
+          [
+            60,
+            88
+          ]
+        ]
+      },
+      {
+        "j": [
+          [
+            92,
+            50
+          ],
+          [
+            80,
+            56
+          ],
+          [
+            80,
+            70
+          ],
+          [
+            80,
+            82
+          ],
+          [
+            40,
+            52
+          ],
+          [
+            42,
+            70
+          ],
+          [
+            40,
+            88
+          ]
+        ]
+      }
+    ],
+    "row": [
+      {
+        "j": [
+          [
+            92,
+            50
+          ],
+          [
+            80,
+            56
+          ],
+          [
+            80,
+            70
+          ],
+          [
+            80,
+            82
+          ],
+          [
+            40,
+            52
+          ],
+          [
+            42,
+            70
+          ],
+          [
+            40,
+            88
+          ]
+        ]
+      },
+      {
+        "j": [
+          [
+            92,
+            50
+          ],
+          [
+            80,
+            56
+          ],
+          [
+            66,
+            62
+          ],
+          [
+            72,
+            74
+          ],
+          [
+            40,
+            52
+          ],
+          [
+            42,
+            70
+          ],
+          [
+            40,
+            88
+          ]
+        ]
+      }
+    ],
+    "pull": [
+      {
+        "j": [
+          [
+            66,
+            24
+          ],
+          [
+            60,
+            34
+          ],
+          [
+            60,
+            20
+          ],
+          [
+            60,
+            10
+          ],
+          [
+            60,
+            62
+          ],
+          [
+            60,
+            76
+          ],
+          [
+            54,
+            86
+          ]
+        ],
+        "l": 0,
+        "b": 1
+      },
+      {
+        "j": [
+          [
+            66,
+            14
+          ],
+          [
+            60,
+            24
+          ],
+          [
+            50,
+            18
+          ],
+          [
+            58,
+            10
+          ],
+          [
+            60,
+            50
+          ],
+          [
+            60,
+            64
+          ],
+          [
+            54,
+            74
+          ]
+        ],
+        "l": 0,
+        "b": 1
+      }
+    ],
+    "press": [
+      {
+        "j": [
+          [
+            60,
+            18
+          ],
+          [
+            60,
+            28
+          ],
+          [
+            50,
+            40
+          ],
+          [
+            58,
+            26
+          ],
+          [
+            60,
+            54
+          ],
+          [
+            60,
+            72
+          ],
+          [
+            60,
+            88
+          ]
+        ]
+      },
+      {
+        "j": [
+          [
+            56,
+            18
+          ],
+          [
+            60,
+            28
+          ],
+          [
+            68,
+            16
+          ],
+          [
+            64,
+            4
+          ],
+          [
+            60,
+            54
+          ],
+          [
+            60,
+            72
+          ],
+          [
+            60,
+            88
+          ]
+        ]
+      }
+    ],
+    "super": [
+      {
+        "j": [
+          [
+            84,
+            80
+          ],
+          [
+            72,
+            82
+          ],
+          [
+            90,
+            84
+          ],
+          [
+            104,
+            86
+          ],
+          [
+            42,
+            84
+          ],
+          [
+            26,
+            85
+          ],
+          [
+            10,
+            86
+          ]
+        ]
+      },
+      {
+        "j": [
+          [
+            84,
+            72
+          ],
+          [
+            72,
+            78
+          ],
+          [
+            90,
+            70
+          ],
+          [
+            104,
+            66
+          ],
+          [
+            42,
+            82
+          ],
+          [
+            26,
+            78
+          ],
+          [
+            10,
+            72
+          ]
+        ]
+      }
+    ],
+    "dead": [
+      {
+        "j": [
+          [
+            18,
+            82
+          ],
+          [
+            30,
+            82
+          ],
+          [
+            30,
+            68
+          ],
+          [
+            30,
+            54
+          ],
+          [
+            62,
+            82
+          ],
+          [
+            62,
+            62
+          ],
+          [
+            82,
+            62
+          ]
+        ]
+      },
+      {
+        "j": [
+          [
+            18,
+            82
+          ],
+          [
+            30,
+            82
+          ],
+          [
+            16,
+            80
+          ],
+          [
+            2,
+            82
+          ],
+          [
+            62,
+            82
+          ],
+          [
+            82,
+            80
+          ],
+          [
+            100,
+            84
+          ]
+        ]
+      }
+    ],
+    "bird": [
+      {
+        "j": [
+          [
+            30,
+            48
+          ],
+          [
+            40,
+            52
+          ],
+          [
+            40,
+            64
+          ],
+          [
+            40,
+            76
+          ],
+          [
+            82,
+            54
+          ],
+          [
+            82,
+            72
+          ],
+          [
+            72,
+            86
+          ]
+        ]
+      },
+      {
+        "j": [
+          [
+            30,
+            48
+          ],
+          [
+            40,
+            52
+          ],
+          [
+            28,
+            50
+          ],
+          [
+            14,
+            48
+          ],
+          [
+            82,
+            54
+          ],
+          [
+            98,
+            56
+          ],
+          [
+            114,
+            58
+          ]
+        ]
+      }
+    ],
+    "calf": [
+      {
+        "j": [
+          [
+            60,
+            18
+          ],
+          [
+            60,
+            28
+          ],
+          [
+            58,
+            42
+          ],
+          [
+            58,
+            54
+          ],
+          [
+            60,
+            54
+          ],
+          [
+            60,
+            72
+          ],
+          [
+            60,
+            88
+          ]
+        ]
+      },
+      {
+        "j": [
+          [
+            60,
+            12
+          ],
+          [
+            60,
+            22
+          ],
+          [
+            58,
+            36
+          ],
+          [
+            58,
+            48
+          ],
+          [
+            60,
+            48
+          ],
+          [
+            60,
+            66
+          ],
+          [
+            62,
+            82
+          ]
+        ]
+      }
+    ]
+  },
+  "illustrationKeywords": [
+    [
+      "bulgarian|split|lunge",
+      "lunge"
+    ],
+    [
+      "squat",
+      "squat"
+    ],
+    [
+      "chống đẩy",
+      "push"
+    ],
+    [
+      "plank",
+      "plank"
+    ],
+    [
+      "bridge",
+      "bridge"
+    ],
+    [
+      "hinge|good morning|rdl|deadlift|romanian",
+      "hinge"
+    ],
+    [
+      "row",
+      "row"
+    ],
+    [
+      "pull-up|chin-up|treo xà|hít xà|xà",
+      "pull"
+    ],
+    [
+      "overhead|wall angel",
+      "press"
+    ],
+    [
+      "superman",
+      "super"
+    ],
+    [
+      "dead bug",
+      "dead"
+    ],
+    [
+      "bird dog",
+      "bird"
+    ],
+    [
+      "nhón|nâng gót",
+      "calf"
+    ]
+  ]
+}

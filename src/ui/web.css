@@ -1,0 +1,74 @@
+:root {
+  --guide-surface: #fff;
+  --guide-text: #1d2923;
+  --guide-border: #d6dfd4;
+  --guide-primary: #245d42;
+  --guide-on-primary: #fff;
+  --guide-notice: #fff4da;
+  --guide-on-notice: #5a4115;
+}
+
+[data-bs-theme="dark"] {
+  --guide-surface: #203029;
+  --guide-text: #f0f5ed;
+  --guide-border: #415248;
+  --guide-primary: #a9e0ae;
+  --guide-on-primary: #14271a;
+  --guide-notice: #392f1d;
+  --guide-on-notice: #ffe1a3;
+  color-scheme: dark;
+}
+
+.btn-primary, .btn-outline-primary {
+  --bs-btn-color: var(--guide-primary);
+  --bs-btn-bg: var(--guide-surface);
+  --bs-btn-border-color: var(--guide-border);
+  --bs-btn-hover-color: var(--guide-on-primary);
+  --bs-btn-hover-bg: var(--guide-primary);
+  --bs-btn-hover-border-color: var(--guide-primary);
+  --bs-btn-active-color: var(--guide-on-primary);
+  --bs-btn-active-bg: var(--guide-primary);
+  --bs-btn-active-border-color: var(--guide-primary);
+  --bs-btn-focus-shadow-rgb: 80, 140, 107;
+  min-height: 44px;
+  font-size: .875rem;
+  font-weight: 700;
+}
+
+.btn-primary {
+  --bs-btn-color: var(--guide-on-primary);
+  --bs-btn-bg: var(--guide-primary);
+  --bs-btn-border-color: var(--guide-primary);
+}
+
+.guide-surface {
+  gap: .625rem;
+  flex-grow: 1;
+  border-radius: 1rem;
+}
+
+.guide-surface.card {
+  --bs-card-border-color: var(--guide-border);
+  --bs-card-bg: var(--guide-surface);
+}
+
+.guide-surface.alert {
+  display: flex;
+  flex-direction: column;
+  --bs-alert-bg: var(--guide-notice);
+  --bs-alert-color: var(--guide-on-notice);
+  --bs-alert-border-color: var(--guide-on-notice);
+}
+
+.guide-field { flex: 1 1 132px; min-width: 0; }
+.guide-field .form-control { min-height: 44px; }
+.guide-table { border: 1px solid var(--guide-border); border-radius: .75rem; }
+.guide-table .table {
+  --bs-table-bg: var(--guide-surface);
+  --bs-table-color: var(--guide-text);
+  --bs-table-border-color: var(--guide-border);
+  --bs-table-striped-color: var(--guide-text);
+}
+
+.guide-table :is(th, td) { padding: .65rem .8rem; }
+.guide-table tbody tr:last-child > * { border-bottom: 0; }

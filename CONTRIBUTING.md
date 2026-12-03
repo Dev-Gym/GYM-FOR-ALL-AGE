@@ -6,8 +6,8 @@ Cảm ơn bạn đã góp ý!
 Mở một **Issue** và chọn mẫu phù hợp: báo sai nội dung, đề xuất bài tập hoặc nguồn, báo lỗi giao diện.
 
 ## Khi sửa nội dung
-1. Fork repo, sửa `index.html`.
-2. Mỗi thông tin y tế hoặc con số mới phải có **link nguồn** (ghi trong mô tả Pull Request, và thêm vào `SRC` nếu là nguồn lớn).
+1. Fork repo, sửa `content/guide.json`.
+2. Mỗi thông tin y tế hoặc con số mới phải có **link nguồn** (ghi trong mô tả Pull Request và cập nhật danh sách nguồn liên quan).
 3. Dùng nguồn chính: WHO, Viện Nhi khoa, bệnh viện lớn, nghiên cứu có bình duyệt. Tránh blog bán sản phẩm.
 4. Giữ văn phong dễ hiểu, câu ngắn, đúng tiếng Việt.
 5. Kiểm tra trên điện thoại và máy tính, cả chế độ sáng và tối.
